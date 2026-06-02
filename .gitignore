@@ -1,0 +1,18 @@
+# Go build outputs
+/api
+/worker
+/bin/
+/dist/
+
+# Go caches
+.coverprofile
+coverage.out
+
+# IDE and OS noise
+.DS_Store
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
